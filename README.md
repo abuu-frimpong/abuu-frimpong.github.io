@@ -1,8 +1,8 @@
 # Abuu Frimpong professional portfolio
 
-Static, responsive portfolio. Six detailed case studies and an illustrative project controls toolkit. No external build dependencies.
+Static responsive portfolio with eight case studies, authentic portrait, published research links, an editable GHG inventory and a project controls workbook.
 
 ## Deploy with GitHub Pages
-Use a public repository called abuu-frimpong.github.io (if available) for a user-site address. Otherwise use a dedicated portfolio repository. Upload index.html, case-*.html, project-controls.html, assets/, and .nojekyll to the main branch. In Settings > Pages, choose Deploy from a branch, main and /(root), then Save. Review GitHub's displayed URL after deployment.
+Upload the contents of this folder to the root of abuu-frimpong/abuu-frimpong.github.io, preserving assets/. Use the main branch and GitHub Pages root. The site uses relative links and has no build dependencies.
 
-All site-relative assets are included. The GHG case uses synthetic data. The coordination toolkit is illustrative, not historic district documentation. Employer and client outcomes are attributed to their teams. Verify personal metrics against experience records before using them in applications. No tracking scripts or forms are included.
+Both downloadable workbooks use explicitly fictional data. Professional work and published research are credited to their respective teams. Private application résumé is not included.
